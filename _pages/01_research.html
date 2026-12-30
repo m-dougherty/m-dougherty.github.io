@@ -19,15 +19,15 @@ class groups, and configuration spaces.<p>
 <ul>
   {% for pub in publications %}
   <li>
-    <a href="{{ pub.pdf }}">{{ pub.title }}</a> <br>
+    <b>{{ pub.title }}</b> <br>
     {% if pub.coauthors != "" %}
       <div class="pubauthors">with {{ pub.coauthors }}</div>
     {% endif %}
     <div class="pubinfo"> 
         {% if pub.preprint == "no" %}
-            <i>{{ pub.publication }}</i> ({{ pub.year }})
+            <i>{{ pub.publication }}</i> ({{ pub.year }}) — <a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>
         {% else %}
-            Preprint ({{ pub.year }})
+            Preprint ({{ pub.year }}) — <a href="{{ pub.arxiv }}">arXiv</a>
         {% endif %}
     </div>
   </li>
@@ -40,15 +40,15 @@ class groups, and configuration spaces.<p>
 <ol reversed>
   {% for pub in publications %}
   <li>
-    <a href="{{ pub.pdf }}">{{ pub.title }}</a> <br>
+    <b>{{ pub.title }}</b> <br>
     {% if pub.coauthors != "" %}
       <div class="pubauthors">with {{ pub.coauthors }}</div>
     {% endif %}
     <div class="pubinfo"> 
         {% if pub.preprint == "no" %}
-            <i>{{ pub.publication }}</i> ({{ pub.year }})
+            <i>{{ pub.publication }}</i> ({{ pub.year }}) — <a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>
         {% else %}
-            Preprint ({{ pub.year }})
+            Preprint ({{ pub.year }}) — <a href="{{ pub.arxiv }}">arXiv</a>
         {% endif %}
     </div>
   </li>

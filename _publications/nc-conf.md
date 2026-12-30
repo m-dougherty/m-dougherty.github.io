@@ -9,5 +9,5 @@ preprint: "no"
 publication: "Discrete & Computational Geometry"
 year: "2024"
 doi: "https://doi.org/10.1007/s00454-024-00682-6"
-pdf: "nc-conf.pdf"
+arxiv: "https://arxiv.org/pdf/2306.08119"
 ---

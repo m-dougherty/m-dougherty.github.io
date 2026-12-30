@@ -8,6 +8,6 @@ inprep: "no"
 preprint: "no"
 publication: "Advances in Mathematics"
 year: "2026"
-doi: ""
-pdf: "gcp2-polynomials-and-cell-structures.pdf"
+doi: "https://doi.org/10.1016/j.aim.2026.111140"
+arxiv: "https://arxiv.org/pdf/2410.03047"
 ---

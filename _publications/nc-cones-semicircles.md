@@ -9,5 +9,5 @@ preprint: "no"
 publication: "Discrete Mathematics"
 year: "2026"
 doi: "https://doi.org/10.1016/j.disc.2025.114782"
-pdf: "nc-cones-semicircles.pdf"
+arxiv: "https://arxiv.org/pdf/2604.14462"
 ---

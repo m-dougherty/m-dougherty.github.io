@@ -8,5 +8,5 @@ preprint: "yes"
 publication: "Preprint"
 year: "2026"
 doi: ""
-pdf: "nc-hull-configurations.pdf"
+arxiv: "https://arxiv.org/abs/2604.14458"
 ---

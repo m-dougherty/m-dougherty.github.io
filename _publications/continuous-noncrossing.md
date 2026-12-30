@@ -8,5 +8,5 @@ preprint: "yes"
 publication: "Preprint"
 year: "2024"
 doi: ""
-pdf: "continuous-noncrossing.pdf"
+arxiv: "https://arxiv.org/pdf/2507.00283"
 ---

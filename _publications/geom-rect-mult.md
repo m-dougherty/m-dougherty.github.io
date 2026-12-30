@@ -8,5 +8,5 @@ preprint: "yes"
 publication: "Preprint"
 year: "2026"
 doi: ""
-pdf: "geom-rect-mult.pdf"
+arxiv: "https://arxiv.org/pdf/2604.14383"
 ---

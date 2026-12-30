@@ -8,5 +8,5 @@ preprint: "yes"
 publication: "Preprint"
 year: "2026"
 doi: ""
-pdf: "https://arxiv.org/pdf/2612.30982"
+arxiv: "https://arxiv.org/pdf/2612.30982"
 ---
