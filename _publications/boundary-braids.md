@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 5
 title: Boundary Braids
 authors: Michael Dougherty, Jon McCammond, and Stefan Witzel
 coauthors: "Jon McCammond and Stefan Witzel"

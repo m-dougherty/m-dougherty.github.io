@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 2
 title: A Decomposition of Parking Functions by Undesired Spaces
 authors: Melody Bruce, Michael Dougherty, Max Hlavacek, Ryo Kudo, and Ian Nicolas
 coauthors: "Melody Bruce, Max Hlavacek, Ryo Kudo, and Ian Nicolas"

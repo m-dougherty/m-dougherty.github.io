@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 10
 title: "Geometric Combinatorics of Polynomials II: Polynomials and Cell Structures"
 authors: Michael Dougherty and Jon McCammond
 coauthors: "Jon McCammond"

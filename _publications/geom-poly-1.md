@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 6
 title: "Geometric Combinatorics of Polynomials I: The Case of a Single Polynomial"
 authors: Michael Dougherty and Jon McCammond
 coauthors: "Jon McCammond"

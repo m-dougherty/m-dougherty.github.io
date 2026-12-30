@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 4
 title: Critical Points, Critical Values, and a Determinant Identity for Complex Polynomials
 authors: Michael Dougherty and Jon McCammond
 coauthors: "Jon McCammond"

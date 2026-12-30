@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 9
 title: "Noncrossing Partitions from Cones and Semicircles"
 authors: "Michael Dougherty, Kaiyi Fang, Yunting Jiang, Edgar Lin, Lucas Lindenmuth, Eleanor Pokras, and Gina Root"
 coauthors: "Kaiyi Fang, Yunting Jiang, Edgar Lin, Lucas Lindenmuth, Eleanor Pokras, and Gina Root"

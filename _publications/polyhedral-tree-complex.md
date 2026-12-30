@@ -1,5 +1,6 @@
 ---
 layout: default
+num: 7
 title: "The Polyhedral Tree Complex"
 authors: Michael Dougherty
 coauthors: ""
