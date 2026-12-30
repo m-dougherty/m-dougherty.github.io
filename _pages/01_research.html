@@ -21,13 +21,13 @@ class groups, and configuration spaces.<p>
   <li>
     <a href="{{ pub.pdf }}">{{ pub.title }}</a> <br>
     {% if pub.coauthors != "" %}
-      <div class="pubauthors">(with {{ pub.coauthors }})</div>
+      <div class="pubauthors">with {{ pub.coauthors }}</div>
     {% endif %}
     <div class="pubinfo"> 
         {% if pub.preprint == "no" %}
-            <i>{{ pub.publication }}</i>, ({{ pub.year }})
+            <i>{{ pub.publication }}</i> ({{ pub.year }})
         {% else %}
-            Preprint, ({{ pub.year }})
+            Preprint ({{ pub.year }})
         {% endif %}
     </div>
   </li>
@@ -46,9 +46,9 @@ class groups, and configuration spaces.<p>
     {% endif %}
     <div class="pubinfo"> 
         {% if pub.preprint == "no" %}
-            <i>{{ pub.publication }}</i>, ({{ pub.year }})
+            <i>{{ pub.publication }}</i> ({{ pub.year }})
         {% else %}
-            Preprint, ({{ pub.year }})
+            Preprint ({{ pub.year }})
         {% endif %}
     </div>
   </li>
