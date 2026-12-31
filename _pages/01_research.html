@@ -19,7 +19,7 @@ class groups, and configuration spaces.<p>
 <ul>
   {% for pub in publications %}
   <li>
-    <b>{{ pub.title }}</b> <br>
+    [<a href="{{ pub.arxiv }}">arXiv</a>] <b>{{ pub.title }}</b> <br>
     {% if pub.coauthors != "" %}
       <div class="pubauthors">with {{ pub.coauthors }}</div>
     {% endif %}
@@ -40,15 +40,15 @@ class groups, and configuration spaces.<p>
 <ol reversed>
   {% for pub in publications %}
   <li>
-    <b>{{ pub.title }}</b> <br>
+    [<a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>] <b>{{ pub.title }}</b> <br>
     {% if pub.coauthors != "" %}
       <div class="pubauthors">with {{ pub.coauthors }}</div>
     {% endif %}
     <div class="pubinfo"> 
         {% if pub.preprint == "no" %}
-            <i>{{ pub.publication }}</i> ({{ pub.year }}) — <a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>
+            <i>{{ pub.publication }}</i> ({{ pub.year }}) 
         {% else %}
-            Preprint ({{ pub.year }}) — <a href="{{ pub.arxiv }}">arXiv</a>
+            Preprint ({{ pub.year }})
         {% endif %}
     </div>
   </li>
