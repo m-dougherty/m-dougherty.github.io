@@ -29,7 +29,7 @@ class groups, and configuration spaces.<p>
         {% else %}
             Preprint ({{ pub.year }})
         {% endif %}
-        [<a href="{{ pub.arxiv }}">arXiv</a>] 
+        <br> [<a href="{{ pub.arxiv }}">arXiv</a>] 
     </div>
   </li>
   {% endfor %}
@@ -51,7 +51,7 @@ class groups, and configuration spaces.<p>
         {% else %}
             Preprint ({{ pub.year }})
         {% endif %}
-        [<a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>]
+        <br> [<a href="{{ pub.doi }}">journal</a> | <a href="{{ pub.arxiv }}">arXiv</a>]
     </div>
   </li>
   {% endfor %}
